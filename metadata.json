@@ -1,0 +1,6 @@
+{
+  "name": "Lumen",
+  "description": "A social photo, reels, stories, and direct messaging community app.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

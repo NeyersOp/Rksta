@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Lumen</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_explore">Explore</string>
+    <string name="nav_create">Create</string>
+    <string name="nav_reels">Reels</string>
+    <string name="nav_profile">Profile</string>
+    <string name="your_story">Your story</string>
+    <string name="activity_title">Notifications</string>
+    <string name="messages_title">Messages</string>
+    <string name="search_hint">Search people, tags, or places</string>
+    <string name="comments_title">Comments</string>
+    <string name="add_comment_hint">Add a comment…</string>
+    <string name="share_to_title">Send to</string>
+    <string name="edit_profile">Edit profile</string>
+    <string name="share_profile">Share profile</string>
+    <string name="follow">Follow</string>
+    <string name="following">Following</string>
+    <string name="message">Message</string>
+    <string name="create_title">New creation</string>
+    <string name="share_action">Share</string>
+    <string name="pick_photos">Choose from gallery</string>
+    <string name="caption_hint">Write a caption, add #hashtags…</string>
+    <string name="location_hint">Add location</string>
+    <string name="no_posts_yet">No posts yet</string>
+    <string name="no_saved_yet">Nothing saved yet</string>
+    <string name="reply_story_hint">Send message…</string>
+</resources>
